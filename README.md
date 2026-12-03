@@ -1,48 +1,48 @@
 # Offline English-to-Arabic Vocabulary Helper
-**Developed by / ÊØæíÑ:** Yahya Al-Ekam
+**Developed by / ØªØ·ÙˆÙŠØ±:** Ahmed Ali (`alekamtech`)
 
 ---
 
-## äÈĞÉ Úä ÇáãÔÑæÚ æåÏİå ÇáÊÚáíãí
-ÃÏÇÉ ÎİíİÉ ÊÚãá **ÈÏæä ÅäÊÑäÊ (100% Offline)** Úáì äÙÇã Windows¡ ÕõããÊ áãÓÇÚÏÉ ÇáãÊÚáãíä Úáì ÇßÊÓÇÈ ÇááÛÉ ÇáÅäÌáíÒíÉ æÊŞæíÉ ãåÇÑÉ ÇáÇÓÊãÇÚ æÈäÇÁ ÍÕíáÉ áÛæíÉ ÍŞíŞíÉ ÃËäÇÁ ÇáŞÑÇÁÉ:
-* **ÊÑÌãÉ ÕæÊíÉ ÊáŞÇÆíÉ:** ÊäØŞ ÇáßáãÉ ÇáÅäÌáíÒíÉ ÇáãÙááÉ **ãÑÊíä ãÊÊÇáíÊíä** áÊÏÑíÈ ÇáÃĞä æÊŞæíÉ ãåÇÑÉ ÇáÇÓÊãÇÚ¡ ãÊÈæÚÉ ÈäØŞ **ÇáÊÑÌãÉ ÇáÚÑÈíÉ ãÑÉ æÇÍÏÉ** áÊÑÓíÎ ÇáãÚäì.
-* **ÈäÇÁ ãÎÒä ßáãÇÊ ÔÎÕí (`my_words.csv`):** ÊÍİÙ ßá ßáãÉ ÌÏíÏÉ ÊáŞÇÆíÇğ Ïæä ÊßÑÇÑ áãÑÇÌÚÊåÇ æÊæÙíİåÇ İí Ìãá æÇáÇÓÊÚÏÇÏ ááÇÎÊÈÇÑÇÊ.
+## Ù†Ø¨Ø°Ø© Ø¹Ù† Ø§Ù„Ù…Ø´Ø±ÙˆØ¹ ÙˆÙ‡Ø¯ÙÙ‡ Ø§Ù„ØªØ¹Ù„ÙŠÙ…ÙŠ
+Ø£Ø¯Ø§Ø© Ø®ÙÙŠÙØ© ØªØ¹Ù…Ù„ **Ø¨Ø¯ÙˆÙ† Ø¥Ù†ØªØ±Ù†Øª (100% Offline)** Ø¹Ù„Ù‰ Ù†Ø¸Ø§Ù… WindowsØŒ ØµÙÙ…Ù…Øª Ù„Ù…Ø³Ø§Ø¹Ø¯Ø© Ø§Ù„Ù…ØªØ¹Ù„Ù…ÙŠÙ† Ø¹Ù„Ù‰ Ø§ÙƒØªØ³Ø§Ø¨ Ø§Ù„Ù„ØºØ© Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ© ÙˆØªÙ‚ÙˆÙŠØ© Ù…Ù‡Ø§Ø±Ø© Ø§Ù„Ø§Ø³ØªÙ…Ø§Ø¹ ÙˆØ¨Ù†Ø§Ø¡ Ø­ØµÙŠÙ„Ø© Ù„ØºÙˆÙŠØ© Ø­Ù‚ÙŠÙ‚ÙŠØ© Ø£Ø«Ù†Ø§Ø¡ Ø§Ù„Ù‚Ø±Ø§Ø¡Ø©:
+- **ØªØ±Ø¬Ù…Ø© ØµÙˆØªÙŠØ© ØªÙ„Ù‚Ø§Ø¦ÙŠØ©:** ØªÙ†Ø·Ù‚ Ø§Ù„ÙƒÙ„Ù…Ø© Ø§Ù„Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ© Ø§Ù„Ù…Ø¸Ù„Ù„Ø© **Ù…Ø±ØªÙŠÙ† Ù…ØªØªØ§Ù„ÙŠØªÙŠÙ†** Ù„ØªØ¯Ø±ÙŠØ¨ Ø§Ù„Ø£Ø°Ù† ÙˆØªÙ‚ÙˆÙŠØ© Ù…Ù‡Ø§Ø±Ø© Ø§Ù„Ø§Ø³ØªÙ…Ø§Ø¹ØŒ Ù…ØªØ¨ÙˆØ¹Ø© Ø¨Ù†Ø·Ù‚ **Ø§Ù„ØªØ±Ø¬Ù…Ø© Ø§Ù„Ø¹Ø±Ø¨ÙŠØ© Ù…Ø±Ø© ÙˆØ§Ø­Ø¯Ø©** Ù„ØªØ±Ø³ÙŠØ® Ø§Ù„Ù…Ø¹Ù†Ù‰.
+- **Ø¨Ù†Ø§Ø¡ Ù…Ø®Ø²Ù† ÙƒÙ„Ù…Ø§Øª Ø´Ø®ØµÙŠ (`my_words.csv`):** ØªØ­ÙØ¸ ÙƒÙ„ ÙƒÙ„Ù…Ø© Ø¬Ø¯ÙŠØ¯Ø© ØªÙ„Ù‚Ø§Ø¦ÙŠØ§Ù‹ Ø¯ÙˆÙ† ØªÙƒØ±Ø§Ø± Ù„Ù…Ø±Ø§Ø¬Ø¹ØªÙ‡Ø§ ÙˆØªÙˆØ¸ÙŠÙÙ‡Ø§ ÙÙŠ Ø¬Ù…Ù„ ÙˆØ§Ù„Ø§Ø³ØªØ¹Ø¯Ø§Ø¯ Ù„Ù„Ø§Ø®ØªØ¨Ø§Ø±Ø§Øª.
 
-### ØÑíŞÉ ÇáÊÍßã æÇáÇÎÊÕÇÑÇÊ (ÇáÒÑ ÇáÖæÆí Caps Lock)
-* **Caps Lock ãØİÃÉ (OFF):** ÇáÃÏÇÉ ãÊæŞİÉ æÊÚãá Úáì ÌåÇÒß ÈÔßá ØÈíÚí.
-* **Caps Lock ãÖÇÁÉ (ON):** ÈãÌÑÏ ÊÙáíá Ãí ßáãÉ ÅäÌáíÒíÉ (ÈÇáãÇæÓ Ãæ áæÍÉ ÇááãÓ) ÊõÊÑÌã æÊõäØŞ æÊõÍİÙ ÊáŞÇÆíÇğ.
+### Ø·Ø±ÙŠÙ‚Ø© Ø§Ù„ØªØ­ÙƒÙ… ÙˆØ§Ù„Ø§Ø®ØªØµØ§Ø±Ø§Øª (Ø§Ù„Ø²Ø± Ø§Ù„Ø¶ÙˆØ¦ÙŠ Caps Lock)
+- **Caps Lock Ù…Ø·ÙØ£Ø© (OFF):** Ø§Ù„Ø£Ø¯Ø§Ø© Ù…ØªÙˆÙ‚ÙØ© ÙˆØªØ¹Ù…Ù„ Ø¹Ù„Ù‰ Ø¬Ù‡Ø§Ø²Ùƒ Ø¨Ø´ÙƒÙ„ Ø·Ø¨ÙŠØ¹ÙŠ.
+- **Caps Lock Ù…Ø¶Ø§Ø¡Ø© (ON):** Ø¨Ù…Ø¬Ø±Ø¯ ØªØ¸Ù„ÙŠÙ„ Ø£ÙŠ ÙƒÙ„Ù…Ø© Ø¥Ù†Ø¬Ù„ÙŠØ²ÙŠØ© (Ø¨Ø§Ù„Ù…Ø§ÙˆØ³ Ø£Ùˆ Ù„ÙˆØ­Ø© Ø§Ù„Ù„Ù…Ø³) ØªÙØªØ±Ø¬Ù… ÙˆØªÙÙ†Ø·Ù‚ ÙˆØªÙØ­ÙØ¸ ØªÙ„Ù‚Ø§Ø¦ÙŠØ§Ù‹.
 
 ---
 
 ## About & Educational Goal
 A lightweight **100% Offline** Windows tool designed to help learners acquire English vocabulary, strengthen listening skills, and build a personal word bank while reading:
-* **Automatic Dual Audio:** Pronounces the selected English word **twice** (for listening practice) followed by **one Arabic translation**.
-* **Personal Word Bank (`my_words.csv`):** Automatically logs new words without duplicates for later review, sentence building, and exam preparation.
+- **Automatic Dual Audio:** Pronounces the selected English word **twice** (for listening practice) followed by **one Arabic translation**.
+- **Personal Word Bank (`my_words.csv`):** Automatically logs new words without duplicates for later review, sentence building, and exam preparation.
 
 ### Controls & Shortcuts (Caps Lock Indicator)
-* **Caps Lock OFF:** Tool is paused (normal PC mode).
-* **Caps Lock ON:** Highlighting any English word automatically translates, speaks, and saves it.
+- **Caps Lock OFF:** Tool is paused (normal PC mode).
+- **Caps Lock ON:** Highlighting any English word automatically translates, speaks, and saves it.
 
 ---
 
-## Installation & Setup / ÎØæÇÊ ÇáÊËÈíÊ æÇáÊÔÛíá
+## Installation & Setup / Ø®Ø·ÙˆØ§Øª Ø§Ù„ØªØ«Ø¨ÙŠØª ÙˆØ§Ù„ØªØ´ØºÙŠÙ„
 
-1. **Install Python 3 / ÊËÈíÊ ÈÇíËæä 3** (with `Add Python to PATH`).
+1. **Install Python 3 / ØªØ«Ø¨ÙŠØª Ø¨Ø§ÙŠØ«ÙˆÙ† 3** (with `Add Python to PATH`).
 
-2. **One-Click Setup / ÇáÊËÈíÊ ÇáÊáŞÇÆí** (Double-click `install.bat` or run in CMD / ÇäŞÑ ãÑÊíä Úáì `install.bat` Ãæ äİøĞ):
+2. **One-Click Setup / Ø§Ù„ØªØ«Ø¨ÙŠØª Ø§Ù„ØªÙ„Ù‚Ø§Ø¦ÙŠ** (Double-click `install.bat` or run in CMD / Ø§Ù†Ù‚Ø± Ù…Ø±ØªÙŠÙ† Ø¹Ù„Ù‰ `install.bat` Ø£Ùˆ Ù†ÙÙ‘Ø°):
 
-    pip install -r requirements.txt
-    py setup_model.py
+        pip install -r requirements.txt
+        py setup_model.py
 
-3. **Enable Arabic Voice (Optional) / ÊİÚíá ÇáÕæÊ ÇáÚÑÈí İí æíäÏæÒ (ÇÎÊíÇÑí):**
+3. **Enable Arabic Voice (Optional) / ØªÙØ¹ÙŠÙ„ Ø§Ù„ØµÙˆØª Ø§Ù„Ø¹Ø±Ø¨ÙŠ ÙÙŠ ÙˆÙŠÙ†Ø¯ÙˆØ² (Ø§Ø®ØªÙŠØ§Ø±ÙŠ):**
    Download `Arabic (Saudi Arabia)` speech pack from Windows Settings, then run in CMD as Admin:
 
-    reg copy "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Tokens\MSTTS_V110_arSA_NaayfM" "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\MSTTS_V110_arSA_NaayfM" /s /f
+        reg copy "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Tokens\MSTTS_V110_arSA_NaayfM" "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\MSTTS_V110_arSA_NaayfM" /s /f
 
-4. **Run Offline / ÊÔÛíá ÇáÃÏÇÉ ÈÏæä ÅäÊÑäÊ:**
-   * **Option A (Easiest / ÇáÃÓåá):** Double-click **`run.bat`** inside the project folder (you can right-click `run.bat` -> *Send to* -> *Desktop (create shortcut)* for quick access).
-   * **Option B (Via Terminal / ÚÈÑ ÇáØÑİíÉ):** Open CMD **inside the project folder** (`Offline-Vocab-Helper`) and run:
+4. **Run Offline / ØªØ´ØºÙŠÙ„ Ø§Ù„Ø£Ø¯Ø§Ø© Ø¨Ø¯ÙˆÙ† Ø¥Ù†ØªØ±Ù†Øª:**
+   * **Option A (Easiest / Ø§Ù„Ø£Ø³Ù‡Ù„):** Double-click **`run.bat`** inside the project folder (you can right-click `run.bat` -> *Send to* -> *Desktop (create shortcut)* for quick access).
+   * **Option B (Via Terminal / Ø¹Ø¨Ø± Ø§Ù„Ø·Ø±ÙÙŠØ©):** Open CMD **inside the project folder** (`Offline-Vocab-Helper`) and run:
 
-    py word_helper.py
+        py word_helper.py
 
    *(Note: Always run the tool from the project folder or via `run.bat` so that your `my_words.csv` word bank stays saved in the same directory).*
