@@ -1,3 +1,5 @@
 argostranslate
-pynput
+ctranslate2
+sentencepiece
 pyperclip
+pynput
